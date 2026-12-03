@@ -14,7 +14,7 @@
 
 I design and build interfaces. Design became the part I care about most: finding the abstraction that makes even the toughest mechanic feel organic, and building each product with the people who'll use it.
 
-Currently building and designing at **Volantis**, an educational platform, and working on [**Simpla**](https://www.simplalegal.com) and [**Marquito**](https://marquito.vercel.app).
+Most recently founding engineer and design lead at **Volantis**, an educational platform. Working on [**Marquito**](https://marquito.vercel.app).
 
 ---
 
